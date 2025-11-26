@@ -10,21 +10,22 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 
-export const HeroHeader = () => {
+export const ContactWizard = () => {
   return (
     <NavigationMenu>
       <NavigationMenuList>
         <NavigationMenuItem>
           <NavigationMenuTrigger>
-            <Image src="/gifs/contact-wizard.gif" width={25} height={25} alt="wizard" className="float-left"/>
-            Contact
+            <Image src="/gifs/contact-wizard.png" width={25} height={25} alt="wizard" className="float-left"/>
+            {/* Contact Wizard */}
           </NavigationMenuTrigger>
           <NavigationMenuContent>
+            <p>Welcome traveler, where doth thee wish to travel to..?</p>
             <NavigationMenuLink asChild>
                 <Link href="https://github.com/ijvadeli" aria-label="Link to my GitHub profile" target="_blank">GitHub</Link>
             </NavigationMenuLink>
             <NavigationMenuLink asChild>
-                <Link href="mailto:idhvandelindt@gmail.com" aria-label="Link to my GitHub profile" target="_blank">Mail</Link>
+                <Link href="mailto:idhvandelindt@gmail.com" aria-label="Link to my GitHub profile" target="_blank">E-Mail</Link>
             </NavigationMenuLink>
           </NavigationMenuContent>
         </NavigationMenuItem>

@@ -1,9 +1,9 @@
-import { HeroHeader } from "@/components/hero-section";
+import { ContactWizard } from "@/components/contact-wizard";
 
 export default function Home() {
   return (
     <>
-      <HeroHeader />
+      <ContactWizard />
     </>
   );
 }
