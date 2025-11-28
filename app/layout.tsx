@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Pixelify_Sans } from "next/font/google";
+import { Roboto_Mono } from "next/font/google";
 import "./globals.css";
 
-const mainFont = Pixelify_Sans ({
+const mainFont = Roboto_Mono ({
   weight: "400",
   subsets: ["latin"],
 });
