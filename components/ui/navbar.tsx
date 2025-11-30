@@ -7,7 +7,7 @@ import {
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu";
+} from "@/components/templates/navigation-menu";
 
 export const NavBar = () => {
   return (
@@ -29,7 +29,7 @@ export const NavBar = () => {
                 href="#"
                 aria-label="Play DOOM"
               >
-                DOOM
+                Projects
               </Link>
             </NavigationMenuLink>
           </NavigationMenuContent>

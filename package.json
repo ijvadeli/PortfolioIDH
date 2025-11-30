@@ -10,16 +10,19 @@
   },
   "dependencies": {
     "@radix-ui/react-navigation-menu": "^1.2.14",
+    "@radix-ui/react-slot": "^1.2.4",
     "@react-spring/web": "^10.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "gsap": "^3.13.0",
     "lucide-react": "^0.555.0",
+    "motion": "^12.23.24",
     "next": "16.0.4",
     "react": "19.2.0",
     "react-clock": "^6.0.0",
     "react-dom": "19.2.0",
     "react-next-parallax": "^0.1.0",
+    "react-scroll-parallax": "^3.5.0",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
